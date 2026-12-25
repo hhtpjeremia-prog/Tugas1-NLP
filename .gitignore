@@ -1,0 +1,31 @@
+# Trained model artifacts
+models/*.pt
+models/*.joblib
+models/*.pkl
+models/*.h5
+models/*.keras
+models/*.tflite
+
+# Raw / local datasets
+refdata/*.csv
+refdata/*.zip
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Archives & OS files
+archive/
+*.zip
+.DS_Store
+Thumbs.db
